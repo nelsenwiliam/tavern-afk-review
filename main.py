@@ -1,3 +1,5 @@
+"""Write the character's one-star Yelp review to /output/entry.txt."""
+
 import os
 
 LINE = (
